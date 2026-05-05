@@ -1,0 +1,1 @@
+Tests:[39m    [32;1m3 passed[39;22m[90m (9 assertions)[39m
